@@ -270,29 +270,14 @@ Clash支持根据需要自定义规则，优先选择某些节点进行连接。
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Mellow 的 TUN 模式能全局代理吗？</h5></div>
+    <div class="panel-body">
+        TUN 模式拦截系统 IP 层流量，可实现全局代理，无需手动设置浏览器或应用代理。适合需要全局科学上网或游戏加速的场景，保证所有流量均走代理节点。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>QuantumultX 的分流规则支持哪些条件？</h5></div>
     <div class="panel-body">
         支持按域名、IP 地址、端口、请求路径、协议类型或关键词进行分流。结合策略组，可实现广告屏蔽、视频加速、游戏优化等多种自定义网络策略。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Potatso Lite 手动节点选择有什么好处？</h5></div>
-    <div class="panel-body">
-        手动选择节点可以让用户根据网络延迟和需求选择最优节点。适合节点不稳定或特定访问需求，灵活调整流量走向，提高访问速度和网络体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>VLESS 的 XTLS 模式如何提升性能？</h5></div>
-    <div class="panel-body">
-        VLESS + XTLS 模式可以在加密传输中减少 TLS 握手和数据复制过程，从而显著降低延迟并减少 CPU 占用。这种优化特别适合高带宽或高并发的场景。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 是什么？它与 Shadowsocks 有何不同？</h5></div>
-    <div class="panel-body">
-        SSR（ShadowsocksR）是 Shadowsocks 的增强版本，增加了多种混淆与加密方式，提高了抗封锁能力。与原版相比，SSR 的兼容性更强，但目前已停止维护，许多用户正逐渐迁移到更先进的 V2Ray 或 Trojan 协议上。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 的主要特点是什么？</h5></div>
-    <div class="panel-body">
-        WinXray 是一款基于 V2Ray 核心的 Windows 客户端，界面直观，支持 VMess、VLess、Trojan、Shadowsocks 等多协议。它提供一键导入订阅、节点测速、自动分流等功能，是适合初学者和进阶用户的图形化代理工具。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Hiddify Next 如何设置用户带宽限制？</h5></div>
@@ -300,9 +285,14 @@ Clash支持根据需要自定义规则，优先选择某些节点进行连接。
         管理员可为每个用户设置独立带宽和流量配额，超出时可自动降速或阻止访问。这样可确保服务器资源合理分配，避免单用户占用过多带宽，提高整体网络效率和公平性。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 是否支持订阅自动更新？</h5></div>
+    <div class="panel-heading"><h5>SSR 是什么？它与 Shadowsocks 有何不同？</h5></div>
     <div class="panel-body">
-        是的，WinXray 支持定时订阅更新。用户可在设置中开启自动更新周期（如每天或每小时），程序会自动下载新节点并替换旧配置，确保使用最新的线路资源。<hr />    </div>
+        SSR（ShadowsocksR）是 Shadowsocks 的增强版本，增加了多种混淆与加密方式，提高了抗封锁能力。与原版相比，SSR 的兼容性更强，但目前已停止维护，许多用户正逐渐迁移到更先进的 V2Ray 或 Trojan 协议上。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Potatso Lite 手动节点选择有什么好处？</h5></div>
+    <div class="panel-body">
+        手动选择节点可以让用户根据网络延迟和需求选择最优节点。适合节点不稳定或特定访问需求，灵活调整流量走向，提高访问速度和网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Clash 是否支持 DNS 分流？</h5></div>
@@ -310,14 +300,24 @@ Clash支持根据需要自定义规则，优先选择某些节点进行连接。
         支持。Clash 可以自定义 DNS 服务器，并通过 rules 区分国内外域名解析方式。比如国内网站可使用本地 DNS，国外网站可走代理 DNS，从而提升访问速度与稳定性。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Mellow 的 TUN 模式能全局代理吗？</h5></div>
-    <div class="panel-body">
-        TUN 模式拦截系统 IP 层流量，可实现全局代理，无需手动设置浏览器或应用代理。适合需要全局科学上网或游戏加速的场景，保证所有流量均走代理节点。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>PassWall2 策略组如何自动优化网络访问？</h5></div>
     <div class="panel-body">
-        PassWall2 结合策略组和延迟检测功能，自动选择最佳节点处理网页、视频和游戏流量。无需手动切换，保证访问速度和稳定性，提升整体网络体验。    </div>
+        PassWall2 结合策略组和延迟检测功能，自动选择最佳节点处理网页、视频和游戏流量。无需手动切换，保证访问速度和稳定性，提升整体网络体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>WinXray 的主要特点是什么？</h5></div>
+    <div class="panel-body">
+        WinXray 是一款基于 V2Ray 核心的 Windows 客户端，界面直观，支持 VMess、VLess、Trojan、Shadowsocks 等多协议。它提供一键导入订阅、节点测速、自动分流等功能，是适合初学者和进阶用户的图形化代理工具。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>VLESS 的 XTLS 模式如何提升性能？</h5></div>
+    <div class="panel-body">
+        VLESS + XTLS 模式可以在加密传输中减少 TLS 握手和数据复制过程，从而显著降低延迟并减少 CPU 占用。这种优化特别适合高带宽或高并发的场景。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>WinXray 是否支持订阅自动更新？</h5></div>
+    <div class="panel-body">
+        是的，WinXray 支持定时订阅更新。用户可在设置中开启自动更新周期（如每天或每小时），程序会自动下载新节点并替换旧配置，确保使用最新的线路资源。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -366,16 +366,16 @@ Clash支持根据需要自定义规则，优先选择某些节点进行连接。
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-11-18-free-ssr-subscribe.htm" title="「11月18日」2026年最新高速V2ray节点/Trojan节点/SSR节点/Clash节点/Shadowrocket节点/Singbox节点免费节点链接订阅，推荐便宜订阅源">「11月18日」2026年最新高速V2ray节点/Trojan节点/SSR节点/Clash节点/Shadowrocket节点/Singbox节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-windows-2026-11-5.htm" title="「11月5日」2025年最新高速Clash节点/Shadowrocket节点/V2ray节点/Singbox节点/Trojan节点/SSR节点免费节点链接订阅，推荐便宜订阅源">「11月5日」2025年最新高速Clash节点/Shadowrocket节点/V2ray节点/Singbox节点/Trojan节点/SSR节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-12-5.htm" title="「12月5日」2026年最新高速SSR节点/Shadowrocket节点/V2ray节点/Trojan节点/Clash节点/Singbox节点免费节点链接订阅，推荐便宜订阅源">「12月5日」2026年最新高速SSR节点/Shadowrocket节点/V2ray节点/Trojan节点/Clash节点/Singbox节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-ssr-node-2026-11-25.htm" title="「11月25日」2026年最新高速Trojan节点/Shadowrocket节点/Clash节点/Singbox节点/V2ray节点/SSR节点免费节点链接订阅，推荐便宜订阅源">「11月25日」2026年最新高速Trojan节点/Shadowrocket节点/Clash节点/Singbox节点/V2ray节点/SSR节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-22-clash-v2ray-ss-ssr.htm" title="「11月22日」2026年最新高速Trojan节点/Singbox节点/V2ray节点/Shadowrocket节点/Clash节点/SSR节点免费节点链接订阅，推荐便宜订阅源">「11月22日」2026年最新高速Trojan节点/Singbox节点/V2ray节点/Shadowrocket节点/Clash节点/SSR节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-6-free-node-subscribe.htm" title="「11月6日」2025年最新高速V2ray节点/Shadowrocket节点/Singbox节点/Trojan节点/SSR节点/Clash节点免费节点链接订阅，推荐便宜订阅源">「11月6日」2025年最新高速V2ray节点/Shadowrocket节点/Singbox节点/Trojan节点/SSR节点/Clash节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-11-21.htm" title="「11月21日」2026年最新高速Trojan节点/SSR节点/Shadowrocket节点/V2ray节点/Singbox节点/Clash节点免费节点链接订阅，推荐便宜订阅源">「11月21日」2026年最新高速Trojan节点/SSR节点/Shadowrocket节点/V2ray节点/Singbox节点/Clash节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-8-free-ssr-subscribe.htm" title="「12月8日」2026年最新高速Trojan节点/V2ray节点/Shadowrocket节点/SSR节点/Clash节点/Singbox节点免费节点链接订阅，推荐便宜订阅源">「12月8日」2026年最新高速Trojan节点/V2ray节点/Shadowrocket节点/SSR节点/Clash节点/Singbox节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-8-free-ssr-subscribe.htm" title="「11月8日」2026年最新高速V2ray节点/SSR节点/Clash节点/Trojan节点/Singbox节点/Shadowrocket节点免费节点链接订阅，推荐便宜订阅源">「11月8日」2026年最新高速V2ray节点/SSR节点/Clash节点/Trojan节点/Singbox节点/Shadowrocket节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-6-clash-v2ray-ss-ssr.htm" title="「12月6日」2026年最新高速SSR节点/Clash节点/Trojan节点/Shadowrocket节点/Singbox节点/V2ray节点免费节点链接订阅，推荐便宜订阅源">「12月6日」2026年最新高速SSR节点/Clash节点/Trojan节点/Shadowrocket节点/Singbox节点/V2ray节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-4-free-node-subscribe.htm" title="「11月4日」2025年最新高速SSR节点/Shadowrocket节点/Singbox节点/Trojan节点/Clash节点/V2ray节点免费节点链接订阅，推荐便宜订阅源">「11月4日」2025年最新高速SSR节点/Shadowrocket节点/Singbox节点/Trojan节点/Clash节点/V2ray节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-11-19.htm" title="「11月19日」2026年最新高速Singbox节点/SSR节点/Shadowrocket节点/Trojan节点/Clash节点/V2ray节点免费节点链接订阅，推荐便宜订阅源">「11月19日」2026年最新高速Singbox节点/SSR节点/Shadowrocket节点/Trojan节点/Clash节点/V2ray节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-28-clash-v2ray-ss-ssr.htm" title="「11月28日」2026年最新高速Shadowrocket节点/Singbox节点/Trojan节点/Clash节点/V2ray节点/SSR节点免费节点链接订阅，推荐便宜订阅源">「11月28日」2026年最新高速Shadowrocket节点/Singbox节点/Trojan节点/Clash节点/V2ray节点/SSR节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/shadowrocket-node-2026-11-7.htm" title="「11月7日」2025年最新高速Singbox节点/SSR节点/Clash节点/Shadowrocket节点/V2ray节点/Trojan节点免费节点链接订阅，推荐便宜订阅源">「11月7日」2025年最新高速Singbox节点/SSR节点/Clash节点/Shadowrocket节点/V2ray节点/Trojan节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-14-free-shadowrocket-node.htm" title="「11月14日」2026年最新高速V2ray节点/Trojan节点/Clash节点/Singbox节点/SSR节点/Shadowrocket节点免费节点链接订阅，推荐便宜订阅源">「11月14日」2026年最新高速V2ray节点/Trojan节点/Clash节点/Singbox节点/SSR节点/Shadowrocket节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-16-clash-v2ray-ss-ssr.htm" title="「11月16日」2026年最新高速SSR节点/Singbox节点/Trojan节点/Clash节点/Shadowrocket节点/V2ray节点免费节点链接订阅，推荐便宜订阅源">「11月16日」2026年最新高速SSR节点/Singbox节点/Trojan节点/Clash节点/Shadowrocket节点/V2ray节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-12-4-free-ssr-subscribe.htm" title="「12月4日」2026年最新高速SSR节点/Singbox节点/Shadowrocket节点/V2ray节点/Clash节点/Trojan节点免费节点链接订阅，推荐便宜订阅源">「12月4日」2026年最新高速SSR节点/Singbox节点/Shadowrocket节点/V2ray节点/Clash节点/Trojan节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-18-free-ssr-subscribe.htm" title="「11月18日」2026年最新高速V2ray节点/Trojan节点/SSR节点/Clash节点/Shadowrocket节点/Singbox节点免费节点链接订阅，推荐便宜订阅源">「11月18日」2026年最新高速V2ray节点/Trojan节点/SSR节点/Clash节点/Shadowrocket节点/Singbox节点免费节点链接订阅，推荐便宜订阅源</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -387,7 +387,7 @@ Clash支持根据需要自定义规则，优先选择某些节点进行连接。
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">7</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+                <h4><span class="badge" style="float: right;">14</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
